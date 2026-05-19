@@ -1,0 +1,16 @@
+body{
+        background:teal;
+      }
+      hr{
+        border-style: dotted none none none;
+        height:0px;
+        border-color: grey;
+        border-width: 8px;
+        width:5%;
+      }
+      h1{
+        color:turquoise;
+      }
+      h3{
+        color:#EAF6F6;
+      }
